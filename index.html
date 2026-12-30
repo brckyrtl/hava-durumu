@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hava Durumu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Hava Durumu</h1>
+
+    <form id="form">
+      <input id="sehir" type="text" placeholder="Şehir adı yaz..." aria-label="Şehir adı" required>
+      <button type="submit">Ara</button>
+    </form>
+
+    <p id="mesaj" role="status"></p>
+
+    <section id="sonuc" hidden>
+      <h2 id="yer"></h2>
+      <p id="sicaklik"></p>
+      <p id="durum"></p>
+      <ul>
+        <li>Hissedilen: <strong id="hissedilen"></strong></li>
+        <li>Nem: <strong id="nem"></strong></li>
+        <li>Rüzgâr: <strong id="ruzgar"></strong></li>
+      </ul>
+    </section>
+
+    <footer>Veri: <a href="https://open-meteo.com/">Open-Meteo.com</a></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
